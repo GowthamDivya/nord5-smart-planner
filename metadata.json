@@ -1,0 +1,6 @@
+{
+  "name": "MyDay",
+  "description": "Smart personal daily timetable and productivity assistant optimized for AMOLED displays and OxygenOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
